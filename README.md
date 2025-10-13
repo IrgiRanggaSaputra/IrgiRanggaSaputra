@@ -15,11 +15,10 @@
 
 ---
 
-## 🚀 About Me  
-- 🔭 I’m currently working on **[Project kamu]**  
-- 🌱 I’m currently learning **[Tech yang sedang dipelajari]**  
-- 💬 Ask me about **[Skill utama]**  
-- ⚡ Fun fact: *I debug faster with coffee ☕*
+## 🚀 About Me    
+- 🌱 I’m currently learning **[Cyber Security]**  
+- 💬 Ask me about **[Computer Network]**  
+- ⚡ Fun fact: *inseparable from coffee ☕*
 ---
 
 ## 🛠 Tech Stack  
